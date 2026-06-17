@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper LaTeX Recovery"
+  short_description: "Recover PDFs to rough or full LaTeX clones."
+  default_prompt: "Use $paper-latex-recovery to recover this paper PDF into a rough LaTeX clone by default, or a full clone if figures are requested."
